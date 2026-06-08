@@ -1,3 +1,18 @@
+# Hash map
+def twoSum(arr, target):
+    seen = {}
+
+    for i, num in enumerate(arr):
+        need = target - num
+
+        if need in seen:
+            return [seen[need], i]
+
+        seen[num] = i
+    
+print(twoSum([3, 4, 5, 6, 8], 11))
+
+
 def twoSum(arr,target):
     nums = [(num,i) for i,num in enumerate(arr)]
     nums.sort()
